@@ -1,0 +1,38 @@
+[
+    {
+        "title": "The Four Agreements: A Practical Guide to Personal Freedom",
+        "price": "£17.66",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/0f/7e/0f7ee69495c0df1d35723f012624a9f8.jpg"
+    },
+    {
+        "title": "The Activist's Tao Te Ching: Ancient Advice for a Modern Revolution",
+        "price": "£32.24",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/96/db/96db61bb53930c560fb4c1c62b583816.jpg"
+    },
+    {
+        "title": "Chasing Heaven: What Dying Taught Me About Living",
+        "price": "£37.80",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/b7/6a/b76a73640d26b09c4a6f373b09050bed.jpg"
+    },
+    {
+        "title": "If I Gave You God's Phone Number....: Searching for Spirituality in America",
+        "price": "£20.91",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/87/fe/87fe3f7f3f62c1b1b81890578c9cf294.jpg"
+    },
+    {
+        "title": "Unreasonable Hope: Finding Faith in the God Who Brings Purpose to Your Pain",
+        "price": "£46.33",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/8b/10/8b102daec94d1ea9c6fc36dd3ec1c1fe.jpg"
+    },
+    {
+        "title": "A New Earth: Awakening to Your Life's Purpose",
+        "price": "£55.65",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/83/c8/83c834b3779be4e577c37ead6d2acf65.jpg"
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "title": "It's Only the Himalayas",
+        "price": "£45.17",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/27/a5/27a53d0bb95bdd88288eaf66c9230d7e.jpg"
+    },
+    {
+        "title": "Full Moon over Noah’s Ark: An Odyssey to Mount Ararat and Beyond",
+        "price": "£49.43",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/57/77/57770cac1628f4407636635f4b85e88c.jpg"
+    },
+    {
+        "title": "See America: A Celebration of Our National Parks & Treasured Sites",
+        "price": "£48.87",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/9a/7e/9a7e63f12829df4b43b31d110bf3dc2e.jpg"
+    },
+    {
+        "title": "Vagabonding: An Uncommon Guide to the Art of Long-Term World Travel",
+        "price": "£36.94",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/d5/bf/d5bf0090470b0b8ea46d9c166f7895aa.jpg"
+    },
+    {
+        "title": "Under the Tuscan Sun",
+        "price": "£37.33",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/98/c2/98c2e95c5fd1a4e7cd5f2b63c52826cb.jpg"
+    },
+    {
+        "title": "A Summer In Europe",
+        "price": "£44.34",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/4e/15/4e15150388702ebca2c5a523ac270539.jpg"
+    },
+    {
+        "title": "The Great Railway Bazaar",
+        "price": "£30.54",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/76/de/76de41867f323d7f1f4fbe2fdfc1b2ba.jpg"
+    },
+    {
+        "title": "A Year in Provence (Provence #1)",
+        "price": "£56.88",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/db/46/db46159b05faa5d95262112bf9c29ddd.jpg"
+    },
+    {
+        "title": "The Road to Little Dribbling: Adventures of an American in Britain (Notes From a Small Island #2)",
+        "price": "£23.21",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/e0/4f/e04f8eda2a2fa947aec17640202d9ab0.jpg"
+    },
+    {
+        "title": "Neither Here nor There: Travels in Europe",
+        "price": "£38.95",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/06/81/0681530a7bc301caf5c3257e1b0f0750.jpg"
+    },
+    {
+        "title": "1,000 Places to See Before You Die",
+        "price": "£26.08",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/d7/0f/d70f7edd92705c45a82118c3ff6c299d.jpg"
+    }
+]

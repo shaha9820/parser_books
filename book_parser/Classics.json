@@ -1,0 +1,116 @@
+[
+    {
+        "title": "The Secret Garden",
+        "price": "£15.08",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/c5/46/c5465a06182ed6ebfa40d049258a2f58.jpg"
+    },
+    {
+        "title": "The Metamorphosis",
+        "price": "£28.58",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/4a/1b/4a1b6e9c1af75db0dc34ae63344f6883.jpg"
+    },
+    {
+        "title": "The Pilgrim's Progress",
+        "price": "£50.26",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/45/bb/45bb59d19eb3aa868293d44809078418.jpg"
+    },
+    {
+        "title": "The Hound of the Baskervilles (Sherlock Holmes #5)",
+        "price": "£14.82",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/1f/b0/1fb03cdabe6001c8a2620f65e025cbd5.jpg"
+    },
+    {
+        "title": "Little Women (Little Women #1)",
+        "price": "£28.07",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/81/f5/81f559ebe403317226fa8b611e35ce8a.jpg"
+    },
+    {
+        "title": "Gone with the Wind",
+        "price": "£32.49",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/27/82/2782701b5c877cb063065b9fc14c5b13.jpg"
+    },
+    {
+        "title": "Candide",
+        "price": "£58.63",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/e3/c4/e3c4aba2409bb769a6488805e3fc4709.jpg"
+    },
+    {
+        "title": "Animal Farm",
+        "price": "£57.22",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/10/db/10db56354b4550d92270c6f097d9bebc.jpg"
+    },
+    {
+        "title": "Wuthering Heights",
+        "price": "£17.73",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/93/4e/934e966c1ddf559d3ac2b5c1407aaf1e.jpg"
+    },
+    {
+        "title": "The Picture of Dorian Gray",
+        "price": "£29.70",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/a6/72/a67245346daa38c2b23a4fc64c6e7115.jpg"
+    },
+    {
+        "title": "The Complete Stories and Poems (The Works of Edgar Allan Poe [Cameo Edition])",
+        "price": "£26.78",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/42/c4/42c48f11b7e70a0f76c5ba9cb5c5018a.jpg"
+    },
+    {
+        "title": "Beowulf",
+        "price": "£38.35",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/dd/6e/dd6e7b84e99f3b4b5655ea0db74af2b4.jpg"
+    },
+    {
+        "title": "And Then There Were None",
+        "price": "£35.01",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/21/bf/21bf2eb0bff3134837def8bd40845ba0.jpg"
+    },
+    {
+        "title": "The Story of Hong Gildong",
+        "price": "£43.19",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/ab/16/ab16eb035cc58809a73c4699477de9cb.jpg"
+    },
+    {
+        "title": "The Little Prince",
+        "price": "£45.42",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/c0/78/c078355608dd81c7c5e4f5e1c5f73d23.jpg"
+    },
+    {
+        "title": "Sense and Sensibility",
+        "price": "£37.46",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/7d/53/7d53e2264b9647ee307259be9f73585d.jpg"
+    },
+    {
+        "title": "Of Mice and Men",
+        "price": "£47.11",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/0f/ca/0fca4597765ffacdb7bd529fc5eb88fa.jpg"
+    },
+    {
+        "title": "Emma",
+        "price": "£32.93",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/09/63/09638baaef52f03827c215029c632a13.jpg"
+    },
+    {
+        "title": "Alice in Wonderland (Alice's Adventures in Wonderland #1)",
+        "price": "£55.53",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/96/ee/96ee77d71a31b7694dac6855f6affe4e.jpg"
+    }
+]

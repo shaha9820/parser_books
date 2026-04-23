@@ -1,0 +1,122 @@
+[
+    {
+        "title": "Scott Pilgrim's Precious Little Life (Scott Pilgrim #1)",
+        "price": "£52.29",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/94/b1/94b1b8b244bce9677c2f29ccc890d4d2.jpg"
+    },
+    {
+        "title": "Tsubasa: WoRLD CHRoNiCLE 2 (Tsubasa WoRLD CHRoNiCLE #2)",
+        "price": "£16.28",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/36/df/36df4caaf1420b1183a8235355d39e69.jpg"
+    },
+    {
+        "title": "This One Summer",
+        "price": "£19.49",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/c4/dd/c4ddd9ced89966b0602ec85e00cd5b61.jpg"
+    },
+    {
+        "title": "The Nameless City (The Nameless City #1)",
+        "price": "£38.16",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/f4/79/f479de5f305c2ac0512702cf7155bb74.jpg"
+    },
+    {
+        "title": "Saga, Volume 5 (Saga (Collected Editions) #5)",
+        "price": "£51.04",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/e1/ea/e1ea6cb36e62ae6dc7b805f68ab9a700.jpg"
+    },
+    {
+        "title": "Rat Queens, Vol. 3: Demons (Rat Queens (Collected Editions) #11-15)",
+        "price": "£50.40",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/f3/ef/f3efd43ae0fa85d9b325d5e8783e7af5.jpg"
+    },
+    {
+        "title": "Princess Jellyfish 2-in-1 Omnibus, Vol. 01 (Princess Jellyfish 2-in-1 Omnibus #1)",
+        "price": "£13.61",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/78/0b/780b2c28122750c2c383846155815bf7.jpg"
+    },
+    {
+        "title": "Pop Gun War, Volume 1: Gift",
+        "price": "£18.97",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/c8/2f/c82f629a31b3f47bdb17ac14aa51076d.jpg"
+    },
+    {
+        "title": "Patience",
+        "price": "£10.16",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/01/72/01726c619a05114dca75bd840095016d.jpg"
+    },
+    {
+        "title": "Outcast, Vol. 1: A Darkness Surrounds Him (Outcast #1)",
+        "price": "£15.44",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/cb/00/cb004189f548d75ad430d3ed19e6daa9.jpg"
+    },
+    {
+        "title": "orange: The Complete Collection 1 (orange: The Complete Collection #1)",
+        "price": "£48.41",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/03/88/03886a8502ca54dbce0d91c2568ab69d.jpg"
+    },
+    {
+        "title": "Lumberjanes, Vol. 2: Friendship to the Max (Lumberjanes #5-8)",
+        "price": "£46.91",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/d3/15/d3158e8d3546fb90cced3c1d44a92a34.jpg"
+    },
+    {
+        "title": "Lumberjanes, Vol. 1: Beware the Kitten Holy (Lumberjanes #1-4)",
+        "price": "£45.61",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/7e/a0/7ea062007ef00107e3c16d336b41fab2.jpg"
+    },
+    {
+        "title": "Lumberjanes Vol. 3: A Terrible Plan (Lumberjanes #9-12)",
+        "price": "£19.92",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/5f/b1/5fb1bf88dcfda795606745ce35be5975.jpg"
+    },
+    {
+        "title": "I Hate Fairyland, Vol. 1: Madly Ever After (I Hate Fairyland (Compilations) #1-5)",
+        "price": "£29.17",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/aa/74/aa74004807e97a79aa084b5db329a99b.jpg"
+    },
+    {
+        "title": "I am a Hero Omnibus Volume 1",
+        "price": "£54.63",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/16/d4/16d443437126bf6d536a89312c1995a5.jpg"
+    },
+    {
+        "title": "Giant Days, Vol. 2 (Giant Days #5-8)",
+        "price": "£22.11",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/90/6f/906f0168b0e155a7077625499b1737b5.jpg"
+    },
+    {
+        "title": "Danganronpa Volume 1",
+        "price": "£51.99",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/78/97/7897eea91c4a85aca58d925861d4afec.jpg"
+    },
+    {
+        "title": "Codename Baboushka, Volume 1: The Conclave of Death",
+        "price": "£36.72",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/f6/88/f688a9d6a89fdf38e4e88439ee9eda69.jpg"
+    },
+    {
+        "title": "Camp Midnight",
+        "price": "£17.08",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/dd/c9/ddc95df6754df8e71bf969c088056188.jpg"
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "title": "In Her Wake",
+        "price": "£12.84",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/5d/72/5d72709c6a7a9584a4d1cf07648bfce1.jpg"
+    },
+    {
+        "title": "The Elephant Tree",
+        "price": "£23.82",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/5d/7e/5d7ecde8e81513eba8a64c9fe000744b.jpg"
+    },
+    {
+        "title": "Behind Closed Doors",
+        "price": "£52.22",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/e1/5c/e15c289ba58cea38519e1281e859f0c1.jpg"
+    },
+    {
+        "title": "You (You #1)",
+        "price": "£43.61",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/d6/97/d697268540fa982f4dce39f61ed3a342.jpg"
+    },
+    {
+        "title": "The Guilty (Will Robie #4)",
+        "price": "£13.82",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/76/de/76deee06ffe45e646c0113af01f4f401.jpg"
+    },
+    {
+        "title": "The 14th Colony (Cotton Malone #11)",
+        "price": "£39.24",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/d9/1a/d91aae72af6c1cb2c63163acabe7895c.jpg"
+    },
+    {
+        "title": "Give It Back",
+        "price": "£18.32",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/8b/7c/8b7c73e075cc687b6890dc0dca9fcbcc.jpg"
+    },
+    {
+        "title": "Killing Floor (Jack Reacher #1)",
+        "price": "£31.49",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/eb/e9/ebe9f06ccebf83d9853a846052b58fff.jpg"
+    },
+    {
+        "title": "The Bone Hunters (Lexy Vaughan & Steven Macaulay #2)",
+        "price": "£59.71",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/ee/d4/eed4d5d63d13f0aa86575c90f8ccacb7.jpg"
+    },
+    {
+        "title": "Far From True (Promise Falls Trilogy #2)",
+        "price": "£34.93",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/87/54/8754267f27581996f93e8d94d3c04bf9.jpg"
+    },
+    {
+        "title": "The Travelers",
+        "price": "£15.77",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/2a/a8/2aa8afd15f97617ab75f616766161cda.jpg"
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "title": "Wall and Piece",
+        "price": "£44.18",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/a5/41/a5416b9646aaa7287baa287ec2590270.jpg"
+    },
+    {
+        "title": "Feathers: Displays of Brilliant Plumage",
+        "price": "£49.05",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/f2/ee/f2ee668cf593ff13a9560c2801e9c2a2.jpg"
+    },
+    {
+        "title": "Art and Fear: Observations on the Perils (and Rewards) of Artmaking",
+        "price": "£48.63",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/ef/80/ef80e6100214c486562a73ce76444826.jpg"
+    },
+    {
+        "title": "The New Drawing on the Right Side of the Brain",
+        "price": "£43.02",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/6a/55/6a55ccd4bc2383f5fe915fbef8bd5a23.jpg"
+    },
+    {
+        "title": "History of Beauty",
+        "price": "£10.29",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/58/a6/58a634c3231b5380544cc330536cb5ea.jpg"
+    },
+    {
+        "title": "The Story of Art",
+        "price": "£41.14",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/bb/36/bb364a10868756d1c0877c928b43b533.jpg"
+    },
+    {
+        "title": "The Art Book",
+        "price": "£32.34",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/99/51/99511f4da1a4a2114e2ed12e6ba17b65.jpg"
+    },
+    {
+        "title": "Ways of Seeing",
+        "price": "£39.51",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/a8/3a/a83a4d31d30dc3cb26a29899a5c3b91d.jpg"
+    }
+]

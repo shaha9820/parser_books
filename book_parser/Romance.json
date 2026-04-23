@@ -1,0 +1,122 @@
+[
+    {
+        "title": "Chase Me (Paris Nights #2)",
+        "price": "£25.27",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/9c/2e/9c2e0eb8866b8e3f3b768994fd3d1c1a.jpg"
+    },
+    {
+        "title": "Black Dust",
+        "price": "£34.53",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/44/cc/44ccc99c8f82c33d4f9d2afa4ef25787.jpg"
+    },
+    {
+        "title": "Her Backup Boyfriend (The Sorensen Family #1)",
+        "price": "£33.97",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/1e/bb/1ebbbc3e2d3249b111033cfc40763b0b.jpg"
+    },
+    {
+        "title": "First and First (Five Boroughs #3)",
+        "price": "£15.97",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/c4/d1/c4d1517cc9370e292366b6132ca9ca36.jpg"
+    },
+    {
+        "title": "Fifty Shades Darker (Fifty Shades #2)",
+        "price": "£21.96",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/cc/bd/ccbdae9e29b3594301528fa2c876ec29.jpg"
+    },
+    {
+        "title": "The Wedding Dress",
+        "price": "£24.12",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/28/99/28992d89f4abf54fba183fc8d074adf3.jpg"
+    },
+    {
+        "title": "Suddenly in Love (Lake Haven #1)",
+        "price": "£55.99",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/e9/f4/e9f4bc8cf5ffaea1504623c936e90a48.jpg"
+    },
+    {
+        "title": "Something More Than This",
+        "price": "£16.24",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/59/10/5910fbd8a95e8e9de9c660b71e0694e2.jpg"
+    },
+    {
+        "title": "Doing It Over (Most Likely To #1)",
+        "price": "£35.61",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/e9/25/e9250495a525eb203652ad9da85ccb8e.jpg"
+    },
+    {
+        "title": "The Wedding Pact (The O'Malleys #2)",
+        "price": "£32.61",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/7e/67/7e67addd80caaf8a9f9e9daa9cf66bb2.jpg"
+    },
+    {
+        "title": "Hold Your Breath (Search and Rescue #1)",
+        "price": "£28.82",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/0b/89/0b89c3b317d0f89da48356a0b5959c1e.jpg"
+    },
+    {
+        "title": "Dirty (Dive Bar #1)",
+        "price": "£40.83",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/ae/90/ae903f6f6d059954be4e85497dd76bf5.jpg"
+    },
+    {
+        "title": "Take Me Home Tonight (Rock Star Romance #3)",
+        "price": "£53.98",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/a6/4b/a64b3c559f59748bfdbbe75be3e16075.jpg"
+    },
+    {
+        "title": "Off the Hook (Fishing for Trouble #1)",
+        "price": "£47.67",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/1d/78/1d78fe226e1adb9cb591fa21f8a9bf68.jpg"
+    },
+    {
+        "title": "A Gentleman's Position (Society of Gentlemen #3)",
+        "price": "£14.75",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/f0/e0/f0e0db3edcb14293a52b51929cc72979.jpg"
+    },
+    {
+        "title": "Sit, Stay, Love",
+        "price": "£20.90",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/8e/40/8e408552c2e7ee81cd60c03c79f604af.jpg"
+    },
+    {
+        "title": "A Girl's Guide to Moving On (New Beginnings #2)",
+        "price": "£31.30",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/f7/a9/f7a90a63f66ac92cc280def001970ed2.jpg"
+    },
+    {
+        "title": "The Perfect Play (Play by Play #1)",
+        "price": "£59.99",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/40/16/4016ffba678f309171d8130135f6eb8e.jpg"
+    },
+    {
+        "title": "Dark Lover (Black Dagger Brotherhood #1)",
+        "price": "£12.87",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/3c/a2/3ca2e61181fc1122658af8f85354bae8.jpg"
+    },
+    {
+        "title": "Changing the Game (Play by Play #2)",
+        "price": "£13.38",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/57/47/57472d9c6d483bee9c38c90bfa10b3ee.jpg"
+    }
+]

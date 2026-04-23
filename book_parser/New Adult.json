@@ -1,0 +1,38 @@
+[
+    {
+        "title": "Without Borders (Wanderlove #1)",
+        "price": "£45.07",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/24/e2/24e2f5c9d325c4004d8190c054da86dd.jpg"
+    },
+    {
+        "title": "The Mistake (Off-Campus #2)",
+        "price": "£43.29",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/a5/43/a543b100a8c1861c1bf5374ca6b576fe.jpg"
+    },
+    {
+        "title": "The Matchmaker's Playbook (Wingmen Inc. #1)",
+        "price": "£55.85",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/84/ac/84acb0606c96e55dc729a9d6572a08fb.jpg"
+    },
+    {
+        "title": "The Hook Up (Game On #1)",
+        "price": "£36.29",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/38/f1/38f1543cd2d51c2728678f5ecc128958.jpg"
+    },
+    {
+        "title": "Shameless",
+        "price": "£58.35",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/a2/19/a2198abf12e3287f84997b35f4e1050e.jpg"
+    },
+    {
+        "title": "Off Sides (Off #1)",
+        "price": "£39.45",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/03/ed/03ed67ea504353b91b035151d8e80db2.jpg"
+    }
+]

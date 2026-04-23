@@ -1,0 +1,122 @@
+[
+    {
+        "title": "Tipping the Velvet",
+        "price": "£53.74",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/26/0c/260c6ae16bce31c8f8c95daddd9f4a1c.jpg"
+    },
+    {
+        "title": "Forever and Forever: The Courtship of Henry Longfellow and Fanny Appleton",
+        "price": "£29.69",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/d6/58/d658a1485b130ff26ca5fb0d5975ed2e.jpg"
+    },
+    {
+        "title": "A Flight of Arrows (The Pathfinders #2)",
+        "price": "£55.53",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/82/96/8296f92b70fb1dafefecda92c1d51941.jpg"
+    },
+    {
+        "title": "The House by the Lake",
+        "price": "£36.95",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/0d/cb/0dcb33d60b0e79adf8ab9842e697ea2e.jpg"
+    },
+    {
+        "title": "Mrs. Houdini",
+        "price": "£30.25",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/0e/fe/0efe86960cdff718aed01a5c3f65b1c3.jpg"
+    },
+    {
+        "title": "The Marriage of Opposites",
+        "price": "£28.08",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/0f/c2/0fc21ec3489cb23116778ee84f425eca.jpg"
+    },
+    {
+        "title": "Glory over Everything: Beyond The Kitchen House",
+        "price": "£45.84",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/96/41/964194a317f8ce5ed031bf4c9ceb43ab.jpg"
+    },
+    {
+        "title": "Love, Lies and Spies",
+        "price": "£20.55",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/7a/22/7a224a6e174af91950e9b124afe54e0e.jpg"
+    },
+    {
+        "title": "A Paris Apartment",
+        "price": "£39.01",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/16/57/16575316618bd7e922d5b0e0f87de2ca.jpg"
+    },
+    {
+        "title": "Lilac Girls",
+        "price": "£17.28",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/6c/2e/6c2e764e3ea89859b52df8de4f12af7a.jpg"
+    },
+    {
+        "title": "The Constant Princess (The Tudor Court #1)",
+        "price": "£16.62",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/fc/80/fc80b999ff4b8ef24b7071f62d2bf6d1.jpg"
+    },
+    {
+        "title": "The Invention of Wings",
+        "price": "£37.34",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/62/fa/62fa1e72f06f05762db5d9cedf654153.jpg"
+    },
+    {
+        "title": "World Without End (The Pillars of the Earth #2)",
+        "price": "£32.97",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/be/7c/be7ce6fbc9a8e1a5a5b5c32e73cfd78a.jpg"
+    },
+    {
+        "title": "The Passion of Dolssa",
+        "price": "£28.32",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/6b/82/6b822681c4035131560d40dd3b5a6a2e.jpg"
+    },
+    {
+        "title": "Girl With a Pearl Earring",
+        "price": "£26.77",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/b7/ad/b7ad37d93d8401c84d7325aa645ff6d5.jpg"
+    },
+    {
+        "title": "Voyager (Outlander #3)",
+        "price": "£21.07",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/b5/d8/b5d813da01f2ccd7bcfe34e2b875e752.jpg"
+    },
+    {
+        "title": "The Red Tent",
+        "price": "£35.66",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/b2/8f/b28f211e50e74445ca071d4279d1080d.jpg"
+    },
+    {
+        "title": "The Last Painting of Sara de Vos",
+        "price": "£55.55",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/bf/fd/bffd473ab232c5f35e8c81bb927f1624.jpg"
+    },
+    {
+        "title": "The Guernsey Literary and Potato Peel Pie Society",
+        "price": "£49.53",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/18/f7/18f7bf6366cd7a8b947fd790d808047b.jpg"
+    },
+    {
+        "title": "Girl in the Blue Coat",
+        "price": "£46.83",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/bf/7a/bf7a5bc1d1ebac5e9b6fbb147828a123.jpg"
+    }
+]

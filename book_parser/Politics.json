@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Libertarianism for Beginners",
+        "price": "£51.33",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/0b/bc/0bbcd0a6f4bcd81ccb1049a52736406e.jpg"
+    },
+    {
+        "title": "Why the Right Went Wrong: Conservatism--From Goldwater to the Tea Party and Beyond",
+        "price": "£52.65",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/db/1b/db1babd3c09b84da800b0e9897fe0097.jpg"
+    },
+    {
+        "title": "Equal Is Unfair: America's Misguided Fight Against Income Inequality",
+        "price": "£56.86",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/00/11/001153d2a22d889837efac1703e10a5e.jpg"
+    }
+]

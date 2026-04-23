@@ -1,0 +1,32 @@
+[
+    {
+        "title": "The Book of Basketball: The NBA According to The Sports Guy",
+        "price": "£44.84",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/61/2c/612caeb0b2acb35c100629f0f52a40d7.jpg"
+    },
+    {
+        "title": "Friday Night Lights: A Town, a Team, and a Dream",
+        "price": "£51.22",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/7d/cf/7dcf6c3b419bf7e7e3b3b8162b177869.jpg"
+    },
+    {
+        "title": "Sugar Rush (Offensive Line #2)",
+        "price": "£24.42",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/c3/a9/c3a90a5baa833a37c29c4b03a444737c.jpg"
+    },
+    {
+        "title": "Settling the Score (The Summer Games #1)",
+        "price": "£44.91",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/9b/4e/9b4ece2ab5a6335c8594c878e2f22df1.jpg"
+    },
+    {
+        "title": "Icing (Aces Hockey #2)",
+        "price": "£40.44",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/8d/1e/8d1e285bf672b2ea66879490cc5f6904.jpg"
+    }
+]

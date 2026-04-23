@@ -1,0 +1,32 @@
+[
+    {
+        "title": "Louisa: The Extraordinary Life of Mrs. Adams",
+        "price": "£16.85",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/6f/d9/6fd92e5143cbd5bb8bcf034e5f007dde.jpg"
+    },
+    {
+        "title": "Setting the World on Fire: The Brief, Astonishing Life of St. Catherine of Siena",
+        "price": "£21.15",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/8b/c4/8bc43a6b42d0283ab4bf611f1b497126.jpg"
+    },
+    {
+        "title": "The Faith of Christopher Hitchens: The Restless Soul of the World's Most Notorious Atheist",
+        "price": "£39.55",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/cc/a4/cca4e6a4cd5c207e7ce7d992ff464c3b.jpg"
+    },
+    {
+        "title": "Benjamin Franklin: An American Life",
+        "price": "£48.19",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/25/f8/25f869fa75340fca0fc2a68e8a0412a1.jpg"
+    },
+    {
+        "title": "The Rise of Theodore Roosevelt (Theodore Roosevelt #1)",
+        "price": "£42.57",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/ff/d4/ffd45d95f314555e20c923d3522adea7.jpg"
+    }
+]

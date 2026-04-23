@@ -1,0 +1,44 @@
+[
+    {
+        "title": "The Lucifer Effect: Understanding How Good People Turn Evil",
+        "price": "£10.40",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/a6/c8/a6c8256b123493472591c5855c7de704.jpg"
+    },
+    {
+        "title": "The Golden Condom: And Other Essays on Love Lost and Found",
+        "price": "£39.43",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/dc/4d/dc4d070e33813a07a4e02f069e6d482f.jpg"
+    },
+    {
+        "title": "It Didn't Start with You: How Inherited Family Trauma Shapes Who We Are and How to End the Cycle",
+        "price": "£56.27",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/ee/a9/eea9e831f8964b4dc0190c84a1f9a1f6.jpg"
+    },
+    {
+        "title": "An Unquiet Mind: A Memoir of Moods and Madness",
+        "price": "£21.30",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/00/29/002924b764dc367dcaa3486fa4c0aa0b.jpg"
+    },
+    {
+        "title": "Thinking, Fast and Slow",
+        "price": "£21.14",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/b4/a5/b4a56663d56f1e84ee1b15bd819563cc.jpg"
+    },
+    {
+        "title": "Civilization and Its Discontents",
+        "price": "£59.95",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/4d/a6/4da6939a6bbd895a5acdeabad46d1f9f.jpg"
+    },
+    {
+        "title": "8 Keys to Mental Health Through Exercise",
+        "price": "£31.04",
+        "in_stock": "In stock",
+        "img": "https://books.toscrape.com/media/cache/b8/44/b844a77409f1d53cbb66148820abc217.jpg"
+    }
+]
